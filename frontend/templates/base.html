@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="OralAI - AI-assisted oral health awareness and preliminary screening platform.">
+
+    <title>{% block title %}OralAI | AI-Powered Oral Health{% endblock %}</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+
+        <nav class="navbar container">
+
+            <a href="/" class="brand">
+                <span class="brand-icon">
+                    <i data-lucide="activity"></i>
+                </span>
+
+                <span>Oral<span class="brand-highlight">AI</span></span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                <i data-lucide="menu"></i>
+
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link">Home</a>
+
+                <a href="#about" class="nav-link">About</a>
+
+                <a href="#how-it-works" class="nav-link">
+                    How It Works
+                </a>
+
+                <a href="#awareness" class="nav-link">
+                    Awareness
+                </a>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="theme-toggle"
+                        id="themeToggle"
+                        aria-label="Toggle colour theme">
+
+                    <i data-lucide="sun"></i>
+
+                </button>
+
+                <a href="#how-it-works"
+                   class="btn btn-primary nav-cta">
+
+                    Explore Screening
+
+                    <i data-lucide="arrow-up-right"></i>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main page content -->
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="/" class="brand">
+
+                    <span class="brand-icon">
+                        <i data-lucide="activity"></i>
+                    </span>
+
+                    <span>Oral<span class="brand-highlight">AI</span></span>
+
+                </a>
+
+                <p>
+                    Bringing AI-assisted technology and oral
+                    health awareness together.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#about">About</a>
+                <a href="#awareness">Awareness</a>
+                <a href="#how-it-works">Screening</a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 OralAI. Educational prototype.
+            </p>
+
+            <p>
+                AI-assisted screening is not a medical diagnosis.
+                Consult a qualified healthcare professional.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
+
+</body>
+</html>
