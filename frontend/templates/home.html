@@ -266,6 +266,9 @@ OralAI | AI-Assisted Oral Health Screening
 
 
 <!-- Screening CTA -->
+
+<!-- Screening CTA -->
+
 <section class="section screening-section" id="screening">
 
     <div class="screening-container">
@@ -278,21 +281,26 @@ OralAI | AI-Assisted Oral Health Screening
         </h2>
 
         <p>
-            Explore the planned image screening experience
-            and learn how AI can support preliminary analysis.
+            Upload an oral cavity image and explore
+            the preliminary classification generated
+            by our trained deep learning model.
         </p>
 
-        <button class="primary-button" type="button" disabled>
-            Screening Module Coming Soon
-        </button>
+        <a
+            href="{{ url_for('screening.screening_page') }}"
+            class="primary-button"
+        >
+            Start Screening <span>↗</span>
+        </a>
 
         <p class="coming-soon-note">
-            The screening functionality will be connected
-            to the trained PyTorch model in a later development phase.
+            Educational AI prototype. Results are not
+            a substitute for professional medical evaluation.
         </p>
 
     </div>
 
 </section>
+
 
 {% endblock %}
